@@ -105,5 +105,6 @@ export const corporateChildcarePartners = [
   { id: 24, image: "/images/corporate-tieup/religarehomeloans-com-logo.png", alt: "Religare Home Loans" },
   { id: 25, image: "/images/corporate-tieup/techmahindra-mscloud-com-logo.png", alt: "Tech Mahindra" },
   { id: 26, image: "/images/corporate-tieup/bank-of-singapore-logo.svg", alt: "Bank of Singapore" },
-  { id: 27, image: "/images/corporate-tieup/bcg-com-logo.png", alt: "BCG" }
+  { id: 27, image: "/images/corporate-tieup/bcg-com-logo.png", alt: "BCG" },
+  { id: 28, image: "/images/corporate-tieup/hitachi-logo.png", alt: "Hitachi" }
 ];
